@@ -1,0 +1,24 @@
+{
+  "name": "ts-webcrawl",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx ./src/index.ts",
+    "test": "vitest run"
+  },
+  "author": "Geoff Riley <geoffr@adaso.com>",
+  "license": "MIT",
+  "description": "",
+  "devDependencies": {
+    "@types/jsdom": "^28.0.1",
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.5"
+  },
+  "dependencies": {
+    "jsdom": "^29.1.0",
+    "p-limit": "^7.3.0"
+  }
+}
